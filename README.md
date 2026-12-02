@@ -5,6 +5,7 @@ solving Advent Of Code 2026 in Rust
 ## status
 
 - day 1 [x]
+- day 2 [x]
 
 ## how to run it
 
