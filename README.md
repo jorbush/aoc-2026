@@ -6,6 +6,7 @@ solving Advent Of Code 2026 in Rust
 
 - day 1 [x][x]
 - day 2 [x][x]
+- day 3 [x][x] 
 
 ## how to run it
 
